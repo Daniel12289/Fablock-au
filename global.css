@@ -1,0 +1,6 @@
+:root { color-scheme: dark; font-family: 'DM Sans', sans-serif; background: #080d18; }
+* { box-sizing: border-box; }
+html, body, #root { width: 100%; min-height: 100%; margin: 0; }
+body { min-width: 320px; min-height: 100dvh; }
+button, textarea { font: inherit; }
+button { -webkit-tap-highlight-color: transparent; }

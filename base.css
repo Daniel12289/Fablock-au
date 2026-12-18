@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap');
+
+:root {
+  /* Overlay layers */
+  --z-overlay: 400;
+  --z-spotlight: 1000;
+  /* System layers */
+  --z-critical: 2000;
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+}
+:root {
+  --background: #080d18;
+  --foreground: #edf2ff;
+  --surface: #111a2a;
+  --surface-foreground: #edf2ff;
+  --sidebar: #0b1220;
+  --sidebar-foreground: #dce6fb;
+  --card: #121d30;
+  --card-foreground: #edf2ff;
+  --popup: #18243a;
+  --popup-foreground: #f5f7ff;
+  --primary: #6d9cff;
+  --primary-foreground: #071225;
+  --secondary: #202d43;
+  --secondary-foreground: #dce7fb;
+  --accent: #a78bfa;
+  --accent-foreground: #120d25;
+  --muted: #182338;
+  --muted-foreground: #91a1bc;
+  --success: #45c99a;
+  --success-foreground: #061b14;
+  --error: #f27e8a;
+  --error-foreground: #26090e;
+  --warning: #e9b96a;
+  --warning-foreground: #241706;
+  --info: #75b8f5;
+  --info-foreground: #071728;
+  --info-hover: #91c7fa;
+  --info-active: #559de0;
+  --border: #26344b;
+  --font-family-base: 'DM Sans', sans-serif;
+  --font-family-display: 'Instrument Serif', serif;
+  --font-family-monospace: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-family-cursive: cursive;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.24);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.32);
+  --shadow-focus: 0 0 0 3px rgba(109, 156, 255, 0.24);
+  --radius-sm: 0.5rem;
+  --radius: 0.75rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.35rem;
+  --radius-full: 9999px;
+  --animation-duration-fast: 120ms;
+  --animation-duration-normal: 200ms;
+  --animation-duration-slow: 320ms;
+  --chart-color-1: #6d9cff;
+  --chart-color-2: #a78bfa;
+  --chart-color-3: #45c99a;
+  --chart-color-4: #e9b96a;
+  --chart-color-5: #f27e8a;
+}
+.dark {}
